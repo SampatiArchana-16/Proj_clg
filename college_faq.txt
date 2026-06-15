@@ -1,0 +1,29 @@
+Q: What is college timing?
+A: College starts at 9:00 AM and ends at 4:00 PM.
+
+Q: Where is the library?
+A: The library is located on the second floor.
+
+Q: Who is the principal?
+A: Dr. Ramesh Kumar is the principal.
+
+Q: What courses are offered?
+A: B.Tech, MBA, MCA and Degree courses.
+
+Q: How can I pay fees?
+A: Fees can be paid online or at the accounts office.
+
+Q: What is the hostel fee?
+A: Hostel fee is Rs. 50,000 per year.
+
+Q: What is the admission process?
+A: Students must submit an application form and required documents.
+
+Q: Which companies visit for placements?
+A: Infosys, TCS, Wipro, Accenture and Cognizant visit for placements.
+
+Q: Is there a transport facility?
+A: Yes, buses are available from major locations.
+
+Q: What is the library timing?
+A: The library is open from 8 AM to 8 PM.
